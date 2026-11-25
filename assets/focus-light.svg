@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="128" viewBox="0 0 1000 128" role="img" aria-label="Focus areas and git-bonsai summary">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Card 1: Current Focus -->
+  <rect x="0.5" y="0.5" width="320" height="127" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="320" height="4" rx="2" fill="#0e8fa0"/>
+  <text x="20" y="30" class="mono" font-size="11.5" font-weight="700" fill="#0e8fa0">01 // CURRENT FOCUS</text>
+  <text x="20" y="58" class="sans" font-size="16" font-weight="700" fill="#1f2328">Multi-Agent AI Systems</text>
+  <text x="20" y="82" class="sans" font-size="12.5" fill="#57606a">Council-based debate, weighted voting,</text>
+  <text x="20" y="100" class="sans" font-size="12.5" fill="#57606a">and tool-use orchestration in TypeScript.</text>
+
+  <!-- Card 2: Engineering Craft -->
+  <rect x="340.5" y="0.5" width="319" height="127" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="340.5" y="0.5" width="319" height="4" rx="2" fill="#b39b18"/>
+  <text x="360" y="30" class="mono" font-size="11.5" font-weight="700" fill="#8a7200">02 // CORE CRAFT</text>
+  <text x="360" y="58" class="sans" font-size="16" font-weight="700" fill="#1f2328">CLIs, Automation &amp; Web</text>
+  <text x="360" y="82" class="sans" font-size="12.5" fill="#57606a">Socket SMTP probing, Playwright crawlers,</text>
+  <text x="360" y="100" class="sans" font-size="12.5" fill="#57606a">Linux TUIs, and full-stack Next.js apps.</text>
+
+  <!-- Card 3: Git Bonsai DNA -->
+  <rect x="679.5" y="0.5" width="320" height="127" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="679.5" y="0.5" width="320" height="4" rx="2" fill="#d96b9c"/>
+  <text x="700" y="30" class="mono" font-size="11.5" font-weight="700" fill="#c04b80">03 // BONSAI DNA</text>
+  <text x="700" y="58" class="sans" font-size="16" font-weight="700" fill="#1f2328">Windswept (Fukinagashi)</text>
+  <text x="700" y="82" class="sans" font-size="12.5" fill="#57606a">Lower JS canopy → upper TS crown,</text>
+  <text x="700" y="100" class="sans" font-size="12.5" fill="#57606a">crowned with sakura streak blossoms.</text>
+</svg>
