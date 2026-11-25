@@ -1,83 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="Aymen Amara (aymnart) — Full-Stack TypeScript, AI Agents &amp; CLIs, Tunisia">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="264" viewBox="0 0 1000 264" role="img" aria-label="Aymen Amara (@aymnart) — Full-Stack TypeScript, Multi-Agent AI, Developer CLIs">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b26"/>
+      <stop offset="0" stop-color="#090d16"/>
+      <stop offset="0.6" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
     </linearGradient>
+    <radialGradient id="glowCyan" cx="0.18" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="0.88" cy="0.72" r="0.45">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2bc4d6"/>
-      <stop offset="0.55" stop-color="#c8b438"/>
-      <stop offset="1" stop-color="#f59ec4"/>
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.52" stop-color="#eab308"/>
+      <stop offset="1" stop-color="#f472b6"/>
     </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="2" height="2" fill="#ffffff" opacity="0.05"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-width="0.6" opacity="0.08"/>
     </pattern>
+    <clipPath id="frame"><rect width="1000" height="264" rx="18"/></clipPath>
   </defs>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .cursor { animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
 
-  <rect width="1000" height="232" rx="16" fill="url(#bg)"/>
-  <rect width="1000" height="232" rx="16" fill="url(#dots)"/>
-  <rect x="0" y="226" width="1000" height="6" rx="3" fill="url(#accent)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="264" fill="url(#bg)"/>
+    <rect width="1000" height="264" fill="url(#grid)"/>
+    <rect width="1000" height="264" fill="url(#glowCyan)"/>
+    <rect width="1000" height="264" fill="url(#glowPink)"/>
+    <rect x="0" y="259" width="1000" height="5" fill="url(#accent)"/>
 
-  <!-- window chrome -->
-  <circle cx="34" cy="32" r="6" fill="#ff5f57"/>
-  <circle cx="54" cy="32" r="6" fill="#febc2e"/>
-  <circle cx="74" cy="32" r="6" fill="#28c840"/>
-  <text x="100" y="37" class="mono" font-size="13" fill="#8b949e">aymnart@tunisia: ~ — zsh</text>
+    <!-- Top brand bar -->
+    <rect x="36" y="24" width="28" height="28" rx="7" fill="#0f172a" stroke="#22d3ee" stroke-width="1.4"/>
+    <path d="M44 33 L50 38 L44 43 M52 43 L58 43" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="43" class="mono" font-size="14" font-weight="700" fill="#e2e8f0">aymnart</text>
+    <text x="143" y="43" class="mono" font-size="13" fill="#64748b">/ profile</text>
 
-  <!-- status pill -->
-  <rect x="786" y="20" width="166" height="24" rx="12" fill="#161b26" stroke="#30363d" stroke-width="1"/>
-  <circle cx="803" cy="32" r="4" fill="#2ea44f"/>
-  <text x="815" y="36" class="mono" font-size="11.5" fill="#c9d1d9">building with AI</text>
+    <!-- Location + Status pills -->
+    <rect x="646" y="24" width="140" height="26" rx="13" fill="#0f172a" stroke="#1e293b"/>
+    <text x="716" y="41" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">TUNISIA · UTC+1</text>
 
-  <!-- prompt & identity -->
-  <text x="56" y="92" class="mono" font-size="18" fill="#8b949e">$ <tspan fill="#c9d1d9">whoami</tspan></text>
-  <text x="56" y="142" class="mono" font-size="44" font-weight="700" fill="#f0f6fc">Aymen Amara</text>
-  <text x="56" y="182" class="mono" font-size="18" fill="#2bc4d6">full-stack TypeScript<tspan fill="#6e7681"> · </tspan><tspan fill="#e0cb52">AI agents &amp; CLIs</tspan><tspan fill="#6e7681"> · </tspan><tspan fill="#f59ec4">Tunisia 🇹🇳</tspan><tspan class="cursor" fill="#c9d1d9"> ▍</tspan></text>
+    <rect x="796" y="24" width="168" height="26" rx="13" fill="#0f172a" stroke="#1e293b"/>
+    <circle cx="813" cy="37" r="4" fill="#22c55e"/>
+    <text x="825" y="41" class="mono" font-size="11" fill="#e2e8f0">open to build</text>
 
-  <!-- pixel windswept bonsai matching aymnart's git-bonsai (JS gold lower + TS cyan upper + sakura) -->
-  <g transform="translate(804 54)" shape-rendering="crispEdges">
-    <!-- upper windswept canopy (TypeScript cyan) -->
-    <rect x="20" y="4" width="24" height="6" fill="#1ea0d0"/>
-    <rect x="12" y="10" width="38" height="8" fill="#30c8e8"/>
-    <rect x="4" y="18" width="42" height="8" fill="#1ea0d0"/>
-    <rect x="14" y="26" width="24" height="6" fill="#167ea6"/>
-    <!-- mid canopy (TypeScript cyan) -->
-    <rect x="44" y="34" width="32" height="6" fill="#30c8e8"/>
-    <rect x="36" y="40" width="48" height="10" fill="#1ea0d0"/>
-    <rect x="46" y="50" width="34" height="6" fill="#167ea6"/>
-    <!-- lower canopy (JavaScript olive-gold) -->
-    <rect x="18" y="56" width="38" height="6" fill="#c8c030"/>
-    <rect x="10" y="62" width="52" height="10" fill="#a8a82b"/>
-    <rect x="18" y="72" width="38" height="6" fill="#868620"/>
-    <!-- trunk & branches leaning left -->
-    <rect x="42" y="24" width="16" height="6" fill="#7c4228"/>
-    <rect x="52" y="30" width="16" height="6" fill="#7c4228"/>
-    <rect x="64" y="36" width="16" height="12" fill="#7c4228"/>
-    <rect x="74" y="48" width="18" height="14" fill="#7c4228"/>
-    <rect x="56" y="68" width="28" height="6" fill="#63331e"/>
-    <rect x="84" y="62" width="18" height="18" fill="#7c4228"/>
-    <rect x="92" y="80" width="16" height="18" fill="#63331e"/>
-    <rect x="84" y="92" width="32" height="6" fill="#522918"/>
-    <!-- sakura blossoms -->
-    <rect x="26" y="12" width="4" height="4" fill="#f59ec4"/>
-    <rect x="14" y="20" width="4" height="4" fill="#f59ec4"/>
-    <rect x="54" y="42" width="4" height="4" fill="#f59ec4"/>
-    <rect x="68" y="46" width="4" height="4" fill="#f59ec4"/>
-    <rect x="28" y="64" width="4" height="4" fill="#f59ec4"/>
-    <!-- green soil mosaic -->
-    <rect x="32" y="98" width="104" height="6" fill="#38a169"/>
-    <rect x="44" y="98" width="12" height="6" fill="#2f855a"/>
-    <rect x="76" y="98" width="16" height="6" fill="#48bb78"/>
-    <rect x="112" y="98" width="10" height="6" fill="#2f855a"/>
-    <!-- terracotta pot -->
-    <rect x="24" y="104" width="120" height="6" fill="#b5653d"/>
-    <rect x="32" y="110" width="104" height="16" fill="#8b4a2b"/>
-    <rect x="40" y="126" width="12" height="6" fill="#5a2e1a"/>
-    <rect x="116" y="126" width="12" height="6" fill="#5a2e1a"/>
+    <!-- Main Identity -->
+    <text x="40" y="96" class="mono" font-size="13" letter-spacing="1.5" fill="#22d3ee">$ whoami</text>
+    <text x="40" y="148" class="sans" font-size="48" font-weight="800" letter-spacing="-1" fill="#f8fafc">Aymen Amara</text>
+    <rect x="358" y="118" width="96" height="28" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="406" y="137" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#22d3ee">@aymnart</text>
+
+    <text x="40" y="185" class="mono" font-size="16" fill="#cbd5e1">Full-Stack TypeScript<tspan fill="#475569">  ·  </tspan><tspan fill="#facc15">Multi-Agent AI</tspan><tspan fill="#475569">  ·  </tspan><tspan fill="#f472b6">Developer CLIs</tspan><tspan class="cursor" fill="#22d3ee"> ▍</tspan></text>
+
+    <!-- Bottom signature tech strip -->
+    <g transform="translate(40, 210)">
+      <rect x="0" y="0" width="92" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <text x="46" y="16" text-anchor="middle" class="mono" font-size="11" fill="#22d3ee">TypeScript</text>
+
+      <rect x="100" y="0" width="76" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <text x="138" y="16" text-anchor="middle" class="mono" font-size="11" fill="#cbd5e1">Next.js</text>
+
+      <rect x="184" y="0" width="76" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <text x="222" y="16" text-anchor="middle" class="mono" font-size="11" fill="#cbd5e1">Node.js</text>
+
+      <rect x="268" y="0" width="74" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <text x="305" y="16" text-anchor="middle" class="mono" font-size="11" fill="#facc15">AI SDK</text>
+
+      <rect x="350" y="0" width="94" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <text x="397" y="16" text-anchor="middle" class="mono" font-size="11" fill="#f472b6">Playwright</text>
+
+      <rect x="452" y="0" width="64" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+      <text x="484" y="16" text-anchor="middle" class="mono" font-size="11" fill="#4ade80">Linux</text>
+    </g>
+
+    <!-- Right-side specimen frame for windswept pixel bonsai -->
+    <rect x="768" y="68" width="196" height="168" rx="14" fill="#0b1120" stroke="#1e293b"/>
+    <text x="784" y="88" class="mono" font-size="10" fill="#64748b">SPECIMEN // FUKINAGASHI</text>
+    <g transform="translate(784 94)" shape-rendering="crispEdges">
+      <rect x="20" y="4" width="24" height="6" fill="#1ea0d0"/>
+      <rect x="12" y="10" width="38" height="8" fill="#30c8e8"/>
+      <rect x="4" y="18" width="42" height="8" fill="#1ea0d0"/>
+      <rect x="14" y="26" width="24" height="6" fill="#167ea6"/>
+      <rect x="44" y="34" width="32" height="6" fill="#30c8e8"/>
+      <rect x="36" y="40" width="48" height="10" fill="#1ea0d0"/>
+      <rect x="46" y="50" width="34" height="6" fill="#167ea6"/>
+      <rect x="18" y="56" width="38" height="6" fill="#eab308"/>
+      <rect x="10" y="62" width="52" height="10" fill="#ca8a04"/>
+      <rect x="18" y="72" width="38" height="6" fill="#a16207"/>
+      <rect x="42" y="24" width="16" height="6" fill="#7c4228"/>
+      <rect x="52" y="30" width="16" height="6" fill="#7c4228"/>
+      <rect x="64" y="36" width="16" height="12" fill="#7c4228"/>
+      <rect x="74" y="48" width="18" height="14" fill="#7c4228"/>
+      <rect x="56" y="68" width="28" height="6" fill="#63331e"/>
+      <rect x="84" y="62" width="18" height="18" fill="#7c4228"/>
+      <rect x="92" y="80" width="16" height="18" fill="#63331e"/>
+      <rect x="84" y="92" width="32" height="6" fill="#522918"/>
+      <rect x="26" y="12" width="4" height="4" fill="#f472b6"/>
+      <rect x="14" y="20" width="4" height="4" fill="#f472b6"/>
+      <rect x="54" y="42" width="4" height="4" fill="#f472b6"/>
+      <rect x="68" y="46" width="4" height="4" fill="#f472b6"/>
+      <rect x="28" y="64" width="4" height="4" fill="#f472b6"/>
+      <rect x="32" y="98" width="104" height="6" fill="#22c55e"/>
+      <rect x="44" y="98" width="12" height="6" fill="#16a34a"/>
+      <rect x="76" y="98" width="16" height="6" fill="#4ade80"/>
+      <rect x="112" y="98" width="10" height="6" fill="#16a34a"/>
+      <rect x="24" y="104" width="120" height="6" fill="#b5653d"/>
+      <rect x="32" y="110" width="104" height="14" fill="#8b4a2b"/>
+      <rect x="40" y="124" width="12" height="5" fill="#5a2e1a"/>
+      <rect x="116" y="124" width="12" height="5" fill="#5a2e1a"/>
+    </g>
   </g>
+  <rect x="0.5" y="0.5" width="999" height="263" rx="18" fill="none" stroke="#1e293b"/>
 </svg>

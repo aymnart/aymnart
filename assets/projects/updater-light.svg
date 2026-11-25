@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="154" viewBox="0 0 492 154" role="img" aria-label="updater — Terminal UI for running configurable Linux update">
+  <defs>
+    <clipPath id="clip"><rect x="0.5" y="0.5" width="491" height="153" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect x="0.5" y="0.5" width="491" height="153" rx="14" fill="#ffffff"/>
+    <rect x="0" y="0" width="4" height="154" fill="#0369a1"/>
+    <text x="22" y="29" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#0369a1">LINUX TUI</text>
+    <path d="M460 22 L470 22 L470 32 M470 22 L458 34" fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="22" y="56" class="sans" font-size="19" font-weight="700" fill="#0f172a">updater</text>
+    <text x="22" y="79" class="sans" font-size="12.5" fill="#475569">Terminal UI for running configurable Linux update</text>
+    <text x="22" y="96" class="sans" font-size="12.5" fill="#475569">pipelines with root/user privilege awareness.</text>
+    <rect x="22" y="112" width="98" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="71.0" y="127" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">TypeScript</text><rect x="128.0" y="112" width="59" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="157.5" y="127" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">Linux</text><rect x="195.0" y="112" width="56" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="223.0" y="127" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">TUI</text>
+  </g>
+  <rect x="0.5" y="0.5" width="491" height="153" rx="14" fill="none" stroke="#e2e8f0"/>
+</svg>
