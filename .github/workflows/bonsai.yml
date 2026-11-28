@@ -2,7 +2,7 @@ name: bonsai
 
 on:
   schedule:
-    - cron: '0 3 * * 1' # re-grow weekly (Mondays 03:00 UTC)
+    - cron: '0 3 * * *' # re-grow daily at 03:00 UTC
   push:
     branches:
       - main
