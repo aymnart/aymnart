@@ -1,0 +1,84 @@
+import { readFile } from 'node:fs/promises';
+import subset from 'subset-font';
+import * as icons from 'simple-icons';
+
+const font = await readFile(
+  new URL(import.meta.resolve('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2')),
+);
+const fonts = new Map();
+export const escape = (s) =>
+  String(s)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
+export const repeat = (n, fn) => Array.from({ length: n }, (_, i) => fn(i)).join('');
+export const motion = (delay, kind = 'pop') => `class="${kind}" style="--d:${Math.round(delay)}ms"`;
+export const group = (content, delay, kind) => `<g ${motion(delay, kind)}>${content}</g>`;
+export const rect = (x, y, w, h, fill, r = 3, attrs = '') =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" ${attrs}/>`;
+export const cell = (x, y, s, color, d, kind) =>
+  rect(x, y, s, s, color, Math.min(4, s / 5), d == null ? '' : motion(d, kind));
+
+const normalize = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const logos = new Map(Object.values(icons).map((icon) => [normalize(icon.title), icon.path]));
+logos.set('bash', logos.get('gnubash'));
+const lines = {
+  Email: 'M2 5H22V19H2Z M2 5L12 13L22 5',
+  LinkedIn: 'M2 2H22V22H2Z M7 10V18M7 6V7M11 18V10M11 14C11 9 18 8 18 14V18',
+  Playwright: 'M3 4Q12 8 21 4V12Q21 18 12 22Q3 18 3 12Z M7 10H9M15 10H17M8 14Q12 18 16 14',
+  Instagram:
+    'M6 2H18Q22 2 22 6V18Q22 22 18 22H6Q2 22 2 18V6Q2 2 6 2ZM17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M17 6H19',
+};
+export function logo(name, x, y, size, color) {
+  const path = logos.get(normalize(name));
+  const line = lines[name] ?? 'M8 5L1 12L8 19M16 5L23 12L16 19M14 3L10 21';
+  return `<g transform="translate(${x} ${y}) scale(${size / 24})"><path ${
+    path ? `fill="${color}" d="${path}"` : `fill="none" stroke="${color}" stroke-width="2" d="${line}"`
+  }/></g>`;
+}
+
+export function drawing(dark) {
+  const [bg, border, ink, muted, ...q] = (
+    dark
+      ? '#140A0B #2E1A1C #FBF3EC #A98F8B #24100F #5A0D12 #9A1218 #E1141A #FF5A5E'
+      : '#FBF3EC #EAD3CC #1E0B0C #7A5E5A #F1E2DD #F7C6BF #F08A80 #E1141A #9A0B10'
+  ).split(' ');
+  let chars = '';
+  function text(x, y, s, size = 23, color = ink, anchor = 'start', max = Infinity) {
+    chars += s;
+    const fit = Math.min(size, max / (String(s).length * 0.61));
+    return `<text x="${x}" y="${y}" fill="${color}" font-size="${fit}" text-anchor="${anchor}">${escape(s)}</text>`;
+  }
+  function heading(title) {
+    return (
+      repeat(4, (i) => cell(32 + (i % 2) * 14, 31 + Math.floor(i / 2) * 14, 11, q[[2, 4, 3, 1][i]], i * 90)) +
+      group(text(73, 54, title, 29), 120)
+    );
+  }
+  async function svg(w, h, body) {
+    const key = [...new Set(chars)].sort().join('');
+    chars = '';
+    if (!fonts.has(key))
+      fonts.set(key, (await subset(font, key, { targetFormat: 'woff2' })).toString('base64'));
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+<style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,${fonts.get(key)}) format('woff2')}
+text{font-family:JB,monospace}
+@media (prefers-reduced-motion:no-preference){
+ .pop,.flip,.drop,.grow,.lit,.streak{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out var(--d) infinite backwards}
+ .flip{animation-name:flip}.drop{animation-name:drop}.grow{animation-name:grow;transform-origin:top}
+ .lit{animation-name:lit}.streak{animation-name:streak}
+}
+@keyframes pop{0%,83%,100%{opacity:0;transform:scale(.4)}3%,79%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,83%,100%{opacity:0;transform:scaleX(0)}5%,79%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,83%,100%{opacity:0;transform:translateY(-36px)}4%,79%{opacity:1;transform:none}}
+@keyframes grow{0%,83%,100%{transform:scaleY(0)}4%,79%{transform:scaleY(1)}}
+@keyframes lit{0%,83%,100%{fill:var(--seed);opacity:.5}4%,19%,79%{fill:${q[4]};opacity:1}14%{fill:${q[2]}}}
+@keyframes streak{0%,83%,100%{opacity:0}3%,8%{opacity:1;fill:var(--base)}11%,79%{opacity:1;fill:${q[4]}}}
+</style>
+${rect(1, 1, w - 2, h - 2, bg, 22, `stroke="${border}" stroke-width="2"`)}
+${body}</svg>\n`;
+  }
+  return { bg, border, ink, muted, q, text, heading, svg };
+}

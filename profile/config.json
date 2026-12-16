@@ -1,0 +1,53 @@
+{
+  "username": "aymnart",
+  "name": "Aymen",
+  "role": "Full-stack TypeScript engineer building AI tools and CLIs",
+  "location": "Tunisia",
+  "photo": { "file": "avatar.png", "crop": [84, 84, 292], "background": "#000000" },
+  "about": [
+    ["Build multi-agent debates in decision-intelligence", "now"],
+    ["Explore weighted voting for AI councils", "ongoing"],
+    ["Ship mailpop, a Playwright crawler", "Jun 2026"],
+    ["Join GitHub", "Jan 2021"]
+  ],
+  "stack": [
+    "TypeScript", "JavaScript", "Python", "Bash", "React", "Next.js", "Tailwind CSS", "Three.js",
+    "Node.js", "Hono", "Drizzle", "PostgreSQL", "Playwright", "Docker", "Linux", "GitHub Actions"
+  ],
+  "projects": [
+    {
+      "name": "decision-intelligence",
+      "url": "https://github.com/aymnart/decision-intelligence",
+      "description": "AI agents debate a question and weigh votes to reach a decision.",
+      "language": "TypeScript",
+      "tags": ["Agents", "Drizzle", "AI SDK"]
+    },
+    {
+      "name": "MailForge",
+      "url": "https://github.com/aymnart/MailForge",
+      "description": "Check mail server responses through direct SMTP connections.",
+      "language": "TypeScript",
+      "tags": ["SMTP", "Sockets"]
+    },
+    {
+      "name": "mailpop",
+      "url": "https://github.com/aymnart/mailpop",
+      "description": "Crawl JavaScript-heavy pages with a headless browser.",
+      "language": "TypeScript",
+      "tags": ["Playwright", "Automation"]
+    },
+    {
+      "name": "port-killa",
+      "url": "https://github.com/aymnart/port-killa",
+      "description": "Free a busy port from the terminal without installing dependencies.",
+      "language": "JavaScript",
+      "tags": ["CLI", "Node.js"]
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/aymnart",
+    "LinkedIn": "https://www.linkedin.com/in/aymenamara/",
+    "Email": ""
+  }
+}
