@@ -66,16 +66,16 @@ export function drawing(dark) {
 @font-face{font-family:JB;src:url(data:font/woff2;base64,${fonts.get(key)}) format('woff2')}
 text{font-family:JB,monospace}
 @media (prefers-reduced-motion:no-preference){
- .pop,.flip,.drop,.grow,.lit,.streak{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out var(--d) infinite backwards}
+ .pop,.flip,.drop,.grow,.lit,.streak{transform-box:fill-box;transform-origin:center;animation:pop 60s ease-out var(--d) infinite backwards}
  .flip{animation-name:flip}.drop{animation-name:drop}.grow{animation-name:grow;transform-origin:top}
  .lit{animation-name:lit}.streak{animation-name:streak}
 }
-@keyframes pop{0%,83%,100%{opacity:0;transform:scale(.4)}3%,79%{opacity:1;transform:scale(1)}}
-@keyframes flip{0%,83%,100%{opacity:0;transform:scaleX(0)}5%,79%{opacity:1;transform:scaleX(1)}}
-@keyframes drop{0%,83%,100%{opacity:0;transform:translateY(-36px)}4%,79%{opacity:1;transform:none}}
-@keyframes grow{0%,83%,100%{transform:scaleY(0)}4%,79%{transform:scaleY(1)}}
-@keyframes lit{0%,83%,100%{fill:var(--seed);opacity:.5}4%,19%,79%{fill:${q[4]};opacity:1}14%{fill:${q[2]}}}
-@keyframes streak{0%,83%,100%{opacity:0}3%,8%{opacity:1;fill:var(--base)}11%,79%{opacity:1;fill:${q[4]}}}
+@keyframes pop{0%,96.5%,100%{opacity:0;transform:scale(.4)}0.6%,95%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,96.5%,100%{opacity:0;transform:scaleX(0)}1%,95%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,96.5%,100%{opacity:0;transform:translateY(-36px)}0.8%,95%{opacity:1;transform:none}}
+@keyframes grow{0%,96.5%,100%{transform:scaleY(0)}0.8%,95%{transform:scaleY(1)}}
+@keyframes lit{0%,96.5%,100%{fill:var(--seed);opacity:.5}0.8%,3.8%,95%{fill:${q[4]};opacity:1}2.8%{fill:${q[2]}}}
+@keyframes streak{0%,96.5%,100%{opacity:0}0.6%,1.6%{opacity:1;fill:var(--base)}2.2%,95%{opacity:1;fill:${q[4]}}}
 </style>
 ${rect(1, 1, w - 2, h - 2, bg, 22, `stroke="${border}" stroke-width="2"`)}
 ${body}</svg>\n`;
