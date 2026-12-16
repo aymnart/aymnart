@@ -1,91 +1,45 @@
-<a href="https://github.com/aymnart">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img src="assets/header-dark.svg" width="100%" alt="Aymen Amara (@aymnart) — Full-Stack TypeScript, Multi-Agent AI, Developer CLIs" />
-  </picture>
-</a>
-
 <p align="center">
-  <a href="https://github.com/aymnart"><img src="https://img.shields.io/badge/GitHub-aymnart-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/aymenamara/"><img src="https://img.shields.io/badge/LinkedIn-aymenamara-0f172a?style=for-the-badge&labelColor=0f172a&color=22d3ee" alt="LinkedIn" /></a>
-  <a href="https://github.com/aymnart?tab=repositories"><img src="https://img.shields.io/badge/Repositories-aymnart-0f172a?style=for-the-badge&labelColor=0f172a&color=eab308" alt="Repositories" /></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" /><img src="profile/cards/header-light.svg" width="100%" alt="Aymen (@aymnart) — Full-stack TypeScript engineer building AI tools and CLIs, Tunisia" /></picture>
 </p>
 
-<img align="right" width="255" src="output/bonsai.gif" alt="aymnart's git-bonsai: a windswept pixel-art tree grown from commit history" />
-
-### `>_` About
-
-Full-stack **TypeScript** engineer from **Tunisia**, building multi-agent AI workflows, browser & SMTP automation, and sharp developer CLIs.
-
-- **Now:** Designing council-based debate & weighted voting in [**decision-intelligence**](https://github.com/aymnart/decision-intelligence)
-- **Shipped:** Socket-level SMTP probing ([**MailForge**](https://github.com/aymnart/MailForge)), headless Playwright crawling ([**mailpop**](https://github.com/aymnart/mailpop)), and zero-dep port killing ([**port-killa**](https://github.com/aymnart/port-killa))
-- **Daily drivers:** TypeScript, Node.js, Next.js, PostgreSQL, Drizzle, Playwright, and Linux
-
-<br clear="right" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg" />
-  <img src="assets/focus-dark.svg" width="100%" alt="Current focus, core craft, and git-bonsai DNA" />
-</picture>
-
-### `//` Featured Projects
-
 <p align="center">
-  <a href="https://github.com/aymnart/decision-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/decision-intelligence-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/decision-intelligence-light.svg" /><img src="assets/projects/decision-intelligence-dark.svg" width="49%" alt="decision-intelligence" /></picture></a>
-  <a href="https://github.com/aymnart/MailForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/mailforge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/mailforge-light.svg" /><img src="assets/projects/mailforge-dark.svg" width="49%" alt="MailForge" /></picture></a>
-  <br/>
-  <a href="https://github.com/aymnart/mailpop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/mailpop-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/mailpop-light.svg" /><img src="assets/projects/mailpop-dark.svg" width="49%" alt="mailpop" /></picture></a>
-  <a href="https://github.com/aymnart/port-killa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/port-killa-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/port-killa-light.svg" /><img src="assets/projects/port-killa-dark.svg" width="49%" alt="port-killa" /></picture></a>
-  <br/>
-  <a href="https://github.com/aymnart/updater"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/updater-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/updater-light.svg" /><img src="assets/projects/updater-dark.svg" width="49%" alt="updater" /></picture></a>
-  <a href="https://github.com/aymnart/solid-fiesta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/solid-fiesta-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/solid-fiesta-light.svg" /><img src="assets/projects/solid-fiesta-dark.svg" width="49%" alt="solid-fiesta" /></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img src="profile/cards/about-light.svg" width="100%" alt="now: Build multi-agent debates in decision-intelligence; ongoing: Explore weighted voting for AI councils; Jun 2026: Ship mailpop, a Playwright crawler; Jan 2021: Join GitHub" /></picture>
 </p>
 
-### `//` Core Stack
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="TypeScript, JavaScript, Python, Bash, React, Next.js, Tailwind CSS, Three.js, Node.js, Hono, Drizzle, PostgreSQL, Playwright, Docker, Linux, GitHub Actions" /></picture>
+</p>
 
-**Languages** &nbsp;·&nbsp;
-<img src="https://img.shields.io/badge/TypeScript-0891b2?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0891b2?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-0891b2?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Bash-0891b2?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Yearly contributions and public non-fork repository totals: Commits: 93, PRs: 12, Issues: 25, Stars: 0, Repos: 40" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Language sizes: TypeScript 66%, JavaScript 17%, CSS 8%, HTML 8%, SCSS 1%" /></picture>
+</p>
 
-**Frontend** &nbsp;·&nbsp;
-<img src="https://img.shields.io/badge/React-4f46e5?style=flat-square&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-4f46e5?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-4f46e5?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Radix_UI-4f46e5?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI" />
-<img src="https://img.shields.io/badge/Three.js-4f46e5?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="contributions: 1491 (2025-12-14 / 2026-12-16); current streak: 1 (2026-12-16); longest streak: 38 (2026-10-27 / 2026-12-03)" /></picture>
+</p>
 
-**Backend & Data** &nbsp;·&nbsp;
-<img src="https://img.shields.io/badge/Node.js-b45309?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Hono-b45309?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
-<img src="https://img.shields.io/badge/Express-b45309?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/Drizzle-b45309?style=flat-square&logo=drizzle&logoColor=white" alt="Drizzle" />
-<img src="https://img.shields.io/badge/Prisma-b45309?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/PostgreSQL-b45309?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MongoDB-b45309?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg" /><img src="profile/cards/projects-light.svg" width="100%" alt="Featured projects" /></picture>
+</p>
 
-**AI, Automation & Infra** &nbsp;·&nbsp;
-<img src="https://img.shields.io/badge/Vercel_AI_SDK-15803d?style=flat-square&logo=vercel&logoColor=white" alt="Vercel AI SDK" />
-<img src="https://img.shields.io/badge/Playwright-15803d?style=flat-square" alt="Playwright" />
-<img src="https://img.shields.io/badge/Docker-15803d?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux-15803d?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/Turborepo-15803d?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo" />
-<img src="https://img.shields.io/badge/pnpm-15803d?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
-<img src="https://img.shields.io/badge/GitHub_Actions-15803d?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<p align="center">
+  <a href="https://github.com/aymnart/decision-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" /><img src="profile/cards/project-1-light.svg" width="49%" alt="decision-intelligence: AI agents debate a question and weigh votes to reach a decision. TypeScript, Agents, Drizzle, AI SDK" /></picture></a>
+  <a href="https://github.com/aymnart/MailForge"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" /><img src="profile/cards/project-2-light.svg" width="49%" alt="MailForge: Check mail server responses through direct SMTP connections. TypeScript, SMTP, Sockets" /></picture></a>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/aymnart/mailpop"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" /><img src="profile/cards/project-3-light.svg" width="49%" alt="mailpop: Crawl JavaScript-heavy pages with a headless browser. TypeScript, Playwright, Automation" /></picture></a>
+  <a href="https://github.com/aymnart/port-killa"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" /><img src="profile/cards/project-4-light.svg" width="49%" alt="port-killa: Free a busy port from the terminal without installing dependencies. JavaScript, CLI, Node.js" /></picture></a>
+</p>
 
-<a href="https://www.linkedin.com/in/aymenamara/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-    <img src="assets/footer-dark.svg" width="100%" alt="aymnart — let's build something sharp" />
-  </picture>
-</a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg" /><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram (not configured)" /></picture>
+  <a href="https://github.com/aymnart"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg" /><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub" /></picture></a>
+  <a href="https://www.linkedin.com/in/aymenamara/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg" /><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn" /></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg" /><img src="profile/cards/link-email-light.svg" width="23%" alt="Email (not configured)" /></picture>
+</p>
 
-<p align="right">
-  <a href="https://github.com/egorthinks/git-bonsai"><img src="https://img.shields.io/badge/grown_with-git--bonsai-0f172a?style=flat-square&labelColor=0f172a&color=22d3ee" alt="grown with git-bonsai" /></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" /><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main — Everything up-to-date" /></picture>
 </p>
