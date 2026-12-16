@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Yearly contributions and public non-fork repository totals: Commits: 93, PRs: 11, Issues: 25, Stars: 0, Repos: 40" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Yearly contributions and public non-fork repository totals: Commits: 93, PRs: 12, Issues: 25, Stars: 0, Repos: 40" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Language sizes: TypeScript 66%, JavaScript 17%, CSS 8%, HTML 8%, SCSS 1%" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="contributions: 1490 (2025-12-14 / 2026-12-16); current streak: 1 (2026-12-16); longest streak: 38 (2026-10-27 / 2026-12-03)" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="contributions: 1491 (2025-12-14 / 2026-12-16); current streak: 1 (2026-12-16); longest streak: 38 (2026-10-27 / 2026-12-03)" /></picture>
 </p>
 
 <p align="center">
