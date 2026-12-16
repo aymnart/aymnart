@@ -47,10 +47,7 @@ export async function pixels({ file, crop, background }) {
   });
 }
 
-export function header({ q, text, muted }, config, portrait, dark) {
-  const shades = dark
-    ? ['#480e10', q[1], '#781015', q[2], q[3], '#f2373b', q[4]]
-    : ['#f9d4ce', q[1], '#f5aaa2', q[2], q[3], '#bc1015', q[4]];
+export function header({ q, face: shades, text, muted }, config, portrait) {
   const face = repeat(1600, (i) => {
     const x = i % 40,
       y = Math.floor(i / 40);

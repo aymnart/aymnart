@@ -63,7 +63,7 @@ for (const theme of ['light', 'dark']) {
     'header',
     1280,
     420,
-    header(draw, c, face, dark),
+    header(draw, c, face),
     `${c.name} (@${c.username}) — ${c.role}, ${c.location}`,
   );
 

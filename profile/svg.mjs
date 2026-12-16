@@ -39,11 +39,13 @@ export function logo(name, x, y, size, color) {
 }
 
 export function drawing(dark) {
-  const [bg, border, ink, muted, ...q] = (
+  const [bg, border, ink, muted, ...rest] = (
     dark
-      ? '#140A0B #2E1A1C #FBF3EC #A98F8B #24100F #5A0D12 #9A1218 #E1141A #FF5A5E'
-      : '#FBF3EC #EAD3CC #1E0B0C #7A5E5A #F1E2DD #F7C6BF #F08A80 #E1141A #9A0B10'
+      ? '#050603 #191C13 #F4F6F1 #A3A69E #0C0F06 #232E04 #475B00 #85A800 #CAFD00 #1B2308 #394A00 #ACD800'
+      : '#F5F9F3 #D7E4D3 #121811 #60655F #E6EEE3 #B6D5AC #81B570 #38860E #225C00 #D4E4CF #95BF87 #2A7000'
   ).split(' ');
+  const q = rest.slice(0, 5);
+  const face = [rest[5], q[1], rest[6], q[2], q[3], rest[7], q[4]];
   let chars = '';
   function text(x, y, s, size = 23, color = ink, anchor = 'start', max = Infinity) {
     chars += s;
@@ -80,5 +82,5 @@ text{font-family:JB,monospace}
 ${rect(1, 1, w - 2, h - 2, bg, 22, `stroke="${border}" stroke-width="2"`)}
 ${body}</svg>\n`;
   }
-  return { bg, border, ink, muted, q, text, heading, svg };
+  return { bg, border, ink, muted, q, face, text, heading, svg };
 }

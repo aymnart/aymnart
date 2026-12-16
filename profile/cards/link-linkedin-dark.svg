@@ -11,8 +11,8 @@ text{font-family:JB,monospace}
 @keyframes flip{0%,96.5%,100%{opacity:0;transform:scaleX(0)}1%,95%{opacity:1;transform:scaleX(1)}}
 @keyframes drop{0%,96.5%,100%{opacity:0;transform:translateY(-36px)}0.8%,95%{opacity:1;transform:none}}
 @keyframes grow{0%,96.5%,100%{transform:scaleY(0)}0.8%,95%{transform:scaleY(1)}}
-@keyframes lit{0%,96.5%,100%{fill:var(--seed);opacity:.5}0.8%,3.8%,95%{fill:#FF5A5E;opacity:1}2.8%{fill:#9A1218}}
-@keyframes streak{0%,96.5%,100%{opacity:0}0.6%,1.6%{opacity:1;fill:var(--base)}2.2%,95%{opacity:1;fill:#FF5A5E}}
+@keyframes lit{0%,96.5%,100%{fill:var(--seed);opacity:.5}0.8%,3.8%,95%{fill:#CAFD00;opacity:1}2.8%{fill:#475B00}}
+@keyframes streak{0%,96.5%,100%{opacity:0}0.6%,1.6%{opacity:1;fill:var(--base)}2.2%,95%{opacity:1;fill:#CAFD00}}
 </style>
-<rect x="1" y="1" width="294" height="94" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<g class="flip" style="--d:80ms"><g transform="translate(32 28) scale(1.6666666666666667)"><path fill="none" stroke="#FF5A5E" stroke-width="2" d="M2 2H22V22H2Z M7 10V18M7 6V7M11 18V10M11 14C11 9 18 8 18 14V18"/></g></g><g class="pop" style="--d:400ms"><text x="94" y="57" fill="#FBF3EC" font-size="26" text-anchor="start">LinkedIn</text></g></svg>
+<rect x="1" y="1" width="294" height="94" rx="22" fill="#050603" stroke="#191C13" stroke-width="2"/>
+<g class="flip" style="--d:80ms"><g transform="translate(32 28) scale(1.6666666666666667)"><path fill="none" stroke="#CAFD00" stroke-width="2" d="M2 2H22V22H2Z M7 10V18M7 6V7M11 18V10M11 14C11 9 18 8 18 14V18"/></g></g><g class="pop" style="--d:400ms"><text x="94" y="57" fill="#F4F6F1" font-size="26" text-anchor="start">LinkedIn</text></g></svg>
